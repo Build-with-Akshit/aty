@@ -30,7 +30,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import org.w3c.dom.Text
 
-@Preview(showBackground = true)
+//@Preview(showBackground = true)
 @Composable
 fun modifierExp() {
     Box(
