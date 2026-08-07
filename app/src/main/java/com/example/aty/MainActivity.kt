@@ -14,6 +14,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.aty.jetpackcompose.ButtonExp
+import com.example.aty.jetpackcompose.C10_navigation.NavGraph
 import com.example.aty.jetpackcompose.OutlinedTextFieldExp
 import com.example.aty.jetpackcompose.TestExample
 import com.example.aty.jetpackcompose.TestExamplePreview
@@ -26,8 +27,8 @@ class MainActivity : ComponentActivity() {
         setContent {
             AtyTheme {
 //                OutlinedTextFieldExp()
-                ButtonExp()
-
+//                ButtonExp()
+                NavGraph()
 //                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 //                    Greeting(
 //                        name = "Android",
