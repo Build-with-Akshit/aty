@@ -22,8 +22,8 @@ fun NavGraph() {
         composable<MyNavRoutes.HomeScreen> {
             HomeScreenUI(navController)
         }
-        composable<MyNavRoutes.WelcomeScreenUI> { backStkEntry ->
-            val data = backStkEntry.toRoute<MyNavRoutes.WelcomeScreenUI>()
+        composable<MyNavRoutes.WelcomeScreenUI> {
+            val data = it.toRoute<MyNavRoutes.WelcomeScreenUI>()
             WelcomeScreenUI(navController, data.userName)
         }
     }
