@@ -23,5 +23,3 @@ fun NavBarProfileScreen(navCont: NavHostController) {
         }
     }
 }
-
-kaddu is so great
