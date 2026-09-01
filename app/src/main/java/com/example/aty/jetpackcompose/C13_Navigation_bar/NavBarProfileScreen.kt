@@ -1,4 +1,4 @@
-package com.example.aty.jetpackcompose.C13_NavBar
+package com.example.aty.jetpackcompose.C13_Navigation_bar
 
 import android.annotation.SuppressLint
 import androidx.compose.foundation.layout.Arrangement

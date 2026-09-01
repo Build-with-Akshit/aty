@@ -14,7 +14,7 @@ class MainActivity : ComponentActivity() {
             AtyTheme {
 //                OutlinedTextFieldExp()
 //                ButtonExp()
-                com.example.aty.jetpackcompose.C13_NavBar.NavGraph()
+                com.example.aty.jetpackcompose.C13_Navigation_bar.NavGraph()
 //                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 //                    Greeting(
 //                        name = "Android",

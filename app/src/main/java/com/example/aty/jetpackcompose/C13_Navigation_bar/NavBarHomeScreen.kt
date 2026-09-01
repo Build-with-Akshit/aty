@@ -1,4 +1,4 @@
-package com.example.aty.jetpackcompose.C13_NavBar
+package com.example.aty.jetpackcompose.C13_Navigation_bar
 
 import android.annotation.SuppressLint
 import androidx.compose.foundation.layout.Arrangement
@@ -10,17 +10,17 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavHostController
 
-@SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
-//@Preview(showSystemUi = true, showBackground = true)
+//@SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
+@Preview(showBackground = true, showSystemUi = true)
 @Composable
-fun NavBarSearchScreen(navCont: NavHostController) {
-
-    Scaffold(bottomBar = {MyNavBar()}) {
+fun NavBarHomeScreen(navCont: NavHostController) {
+    Scaffold(bottomBar = {}) {
         Column(Modifier.fillMaxSize(), Arrangement.Center, Alignment.CenterHorizontally) {
-            Text("Search Screen", fontWeight = FontWeight.Bold, fontSize = 30.sp)
+            Text("Home Screen", fontWeight = FontWeight.Bold, fontSize = 30.sp)
         }
     }
 

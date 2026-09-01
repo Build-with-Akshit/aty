@@ -1,4 +1,4 @@
-package com.example.aty.jetpackcompose.C13_NavBar
+package com.example.aty.jetpackcompose.C13_Navigation_bar
 
 import android.annotation.SuppressLint
 import androidx.compose.foundation.layout.Arrangement
@@ -16,10 +16,10 @@ import androidx.navigation.NavHostController
 @SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
 //@Preview(showBackground = true, showSystemUi = true)
 @Composable
-fun NavBarHomeScreen(navCont: NavHostController) {
+fun NavBarNotificationScreen(navCont: NavHostController) {
     Scaffold(bottomBar = {MyNavBar()}) {
         Column(Modifier.fillMaxSize(),Arrangement.Center,Alignment.CenterHorizontally) {
-            Text("Home Screen", fontWeight = FontWeight.Bold, fontSize = 30.sp)
+            Text("Notification Screen", fontWeight = FontWeight.Bold, fontSize = 30.sp)
         }
     }
 

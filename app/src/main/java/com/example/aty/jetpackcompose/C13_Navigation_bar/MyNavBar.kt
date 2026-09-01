@@ -1,4 +1,4 @@
-package com.example.aty.jetpackcompose.C13_NavBar
+package com.example.aty.jetpackcompose.C13_Navigation_bar
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
