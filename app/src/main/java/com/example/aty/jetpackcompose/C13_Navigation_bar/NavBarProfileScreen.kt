@@ -17,7 +17,7 @@ import androidx.navigation.NavHostController
 //@Preview(showSystemUi = true, showBackground = true)
 @Composable
 fun NavBarProfileScreen(navCont: NavHostController) {
-    Scaffold(bottomBar = {MyNavBar()}) {
+    Scaffold(bottomBar = {MyNavBar(navCont) }) {
         Column(Modifier.fillMaxSize(),Arrangement.Center,Alignment.CenterHorizontally) {
             Text("Profile Screen", fontWeight = FontWeight.Bold, fontSize = 30.sp)
         }

@@ -4,6 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import com.example.aty.jetpackcompose.C13_Navigation_bar.NavGraph
 import com.example.aty.ui.theme.AtyTheme
 
 class MainActivity : ComponentActivity() {
@@ -14,7 +15,8 @@ class MainActivity : ComponentActivity() {
             AtyTheme {
 //                OutlinedTextFieldExp()
 //                ButtonExp()
-                com.example.aty.jetpackcompose.C13_Navigation_bar.NavGraph()
+//                com.example.aty.jetpackcompose.C13_Navigation_bar.NavGraph()
+                NavGraph()
 //                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 //                    Greeting(
 //                        name = "Android",

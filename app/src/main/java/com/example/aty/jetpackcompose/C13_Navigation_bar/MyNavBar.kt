@@ -13,13 +13,14 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
 
 data class NavItem(var title: String, var icon: ImageVector, val route : NavBarRoutes)
 
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
-fun MyNavBar() {
+fun MyNavBar(navCont: NavHostController) {
     /*
         BottomAppBar() {
             Row(Modifier.fillMaxWidth(), Arrangement.SpaceAround) {
@@ -38,14 +39,9 @@ fun MyNavBar() {
             }
         }
     */
-    val navItems = listOf(
-        NavItem("Howe", Icons.Default.Home, NavBarRoutes.HomeScreen),
-        NavItem("Search", Icons.Default.Search, NavBarRoutes.SearchScreen),
-        NavItem("Notification", Icons.Default.Notifications, NavBarRoutes.NotificationScreen),
-        NavItem("Profile", Icons.Default.Person, NavBarRoutes.ProfileScreen)
-    )
 
     /*
+
         NavigationBar(containerColor = Color.Blue) {
             Row(Modifier.fillMaxWidth(), Arrangement.SpaceAround) {
                 IconButton(onClick = {}) {
@@ -64,13 +60,19 @@ fun MyNavBar() {
         }
     */
 
+    val navItems = listOf(
+        NavItem("Howe", Icons.Default.Home, NavBarRoutes.HomeScreen),
+        NavItem("Search", Icons.Default.Search, NavBarRoutes.SearchScreen),
+        NavItem("Notification", Icons.Default.Notifications, NavBarRoutes.NotificationScreen),
+        NavItem("Profile", Icons.Default.Person, NavBarRoutes.ProfileScreen)
+    )
 
     NavigationBar() {
         navItems.forEach {
             NavigationBarItem(
-                selected = true,
-                onClick = { rememberNavController().navigate(it.route) },
-                icon = { Icon(it.icon, "${it.title}") },
+                selected = false,
+                onClick = { navCont.navigate(it.route) },
+                icon = { Icon(it.icon, it.title) },
                 label = { Text(it.title) })
         }
         NavigationBarItem(
