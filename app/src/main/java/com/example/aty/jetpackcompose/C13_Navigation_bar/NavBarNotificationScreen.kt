@@ -17,7 +17,7 @@ import androidx.navigation.NavHostController
 //@Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun NavBarNotificationScreen(navCont: NavHostController) {
-    Scaffold(bottomBar = {MyNavBar(navCont) }) {
+    Scaffold(bottomBar = {MyNavBar(navCont,"Notification") }) {
         Column(Modifier.fillMaxSize(),Arrangement.Center,Alignment.CenterHorizontally) {
             Text("Notification Screen", fontWeight = FontWeight.Bold, fontSize = 30.sp)
         }

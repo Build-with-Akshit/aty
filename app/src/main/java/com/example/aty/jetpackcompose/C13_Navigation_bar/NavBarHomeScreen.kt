@@ -19,7 +19,7 @@ import androidx.navigation.NavHostController
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun NavBarHomeScreen(navCont: NavHostController) {
-    Scaffold(bottomBar = {MyNavBar(navCont)}) {
+    Scaffold(bottomBar = {MyNavBar(navCont,"Home")}) {
         Column(Modifier.fillMaxSize(), Arrangement.Center, Alignment.CenterHorizontally) {
             Text("Home Screen", fontWeight = FontWeight.Bold, fontSize = 30.sp)
         }

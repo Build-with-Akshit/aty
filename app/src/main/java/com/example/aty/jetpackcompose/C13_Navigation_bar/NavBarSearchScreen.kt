@@ -18,7 +18,7 @@ import androidx.navigation.NavHostController
 @Composable
 fun NavBarSearchScreen(navCont: NavHostController) {
 
-    Scaffold(bottomBar = {MyNavBar(navCont) }) {
+    Scaffold(bottomBar = {MyNavBar(navCont,"Search") }) {
         Column(Modifier.fillMaxSize(), Arrangement.Center, Alignment.CenterHorizontally) {
             Text("Search Screen", fontWeight = FontWeight.Bold, fontSize = 30.sp)
         }
